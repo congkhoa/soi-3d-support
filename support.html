@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Soi 3D: help</title>
+<style>
+:root { color-scheme: light dark; --text: #1c1c1e; --quiet: #5b5b60; --back: #ffffff; --link: #0a58ca; --line: #dcdce0 }
+@media (prefers-color-scheme: dark) {
+  :root { --text: #f2f2f7; --quiet: #a9a9b0; --back: #131316; --link: #7db4ff; --line: #34343a }
+}
+body { margin: 0 auto; max-width: 42rem; padding: 1.5rem 1.25rem 4rem; background: var(--back); color: var(--text);
+  font: 1.0625rem/1.6 -apple-system, system-ui, "Segoe UI", Roboto, sans-serif; overflow-wrap: break-word }
+nav { display: flex; flex-wrap: wrap; gap: .25rem 1.25rem; padding-bottom: .75rem; border-bottom: 1px solid var(--line) }
+nav a { padding: .6rem 0 }
+h1 { font-size: 1.75rem; line-height: 1.25; margin: 2rem 0 1rem; text-wrap: balance }
+h2 { font-size: 1.2rem; line-height: 1.35; margin: 2.25rem 0 .5rem; text-wrap: balance }
+p, ul { margin: 0 0 1rem }
+li { margin-bottom: .4rem }
+a { color: var(--link) }
+</style>
+</head>
+<body>
+<nav>
+<a href="support.html">Help</a>
+<a href="privacy.html">Privacy</a>
+<a href="support-vi.html" lang="vi">Tiếng Việt</a>
+</nav>
+<main>
+<h1>Soi 3D: help</h1>
+<p><strong>Contact:</strong> write to us at <a href="https://github.com/congkhoa/soi-3d-support/issues">https://github.com/congkhoa/soi-3d-support/issues</a>. You need a free GitHub account. Everybody can read what is written there, so leave out anything private.</p>
+<h2>Which files can it open?</h2>
+<p>STL (binary and text), OBJ, 3MF and GLB. Not STEP and not G-code. GLB files packed with Draco or meshopt do not open; export them again without compression.</p>
+<h2>The size is wrong</h2>
+<p>STL and OBJ files do not say which unit they use. Soi 3D takes millimeters. Tap the unit on the card to change it.</p>
+<h2>The app says that the surface has holes or faults</h2>
+<p>Some triangles are missing, are there twice, or face another way than their neighbors. You can look at the file and measure it, but weight and price are rough. "Check for printing" shows where the faults are.</p>
+<h2>What does "Check for printing" look at?</h2>
+<p>Holes, faces that point inwards or are in the file twice, thin walls, loose pieces, hollows, the base, what hangs in the air, and the size. The limits are those of a printer for plastic filament with a nozzle of 0.4 mm:</p>
+<ul>
+<li>Walls thinner than 0.8 mm: the app mentions them. They can be printed, but break easily.</li>
+<li>Walls thinner than 0.4 mm: the nozzle is wider than that, so they may be missing from the print. The app warns, and says "Not ready to print" if whole pieces would go missing.</li>
+</ul>
+<p>"Can be printed" means that the file is sound. It is not a promise that every print succeeds.</p>
+<h2>My 3MF file has several plates or parts</h2>
+<p>The app shows how many there are. Tap the button with the parts to look at one plate or one part. "Check for printing" looks at every part that lies on a plate, one after the other, and lists those with a problem. "Continue to print" hands on the whole file as it is. A repair makes a new file of the one part that is on screen; put it in place of the old part in your slicer.</p>
+<h2>What does the repair change?</h2>
+<p>Small faults are mended where they are. If there are many, the app builds a new surface around the model: closed, solid, with walls of at least about 1.2 mm and a flat base. Details finer than about 0.4 mm can get lost, and colors are not kept. The original file is never changed. The repaired model is a new file in the folder Soi 3D in the Files app.</p>
+<h2>What does ≈ in front of the volume mean?</h2>
+<p>The surface has holes, or the file has parts that overlap or are inside out. Soi 3D then measures the volume instead of adding it up. It is close, but not exact.</p>
+<h2>How does the quote work out the weight?</h2>
+<p>A wall of even thickness all round, and the inside filled to the percentage you typed, times the density of the material. Supports and failed prints are not included.</p>
+<h2>I bought Pro, and it is locked on my new phone</h2>
+<p>Tap Pro on the first screen, then Restore purchase. Use the same Apple Account.</p>
+<h2>I want my money back</h2>
+<p>Apple decides about refunds: <a href="https://reportaproblem.apple.com">https://reportaproblem.apple.com</a></p>
+</main>
+</body>
+</html>

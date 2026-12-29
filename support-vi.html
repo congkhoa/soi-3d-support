@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Soi 3D: trợ giúp</title>
+<style>
+:root { color-scheme: light dark; --text: #1c1c1e; --quiet: #5b5b60; --back: #ffffff; --link: #0a58ca; --line: #dcdce0 }
+@media (prefers-color-scheme: dark) {
+  :root { --text: #f2f2f7; --quiet: #a9a9b0; --back: #131316; --link: #7db4ff; --line: #34343a }
+}
+body { margin: 0 auto; max-width: 42rem; padding: 1.5rem 1.25rem 4rem; background: var(--back); color: var(--text);
+  font: 1.0625rem/1.6 -apple-system, system-ui, "Segoe UI", Roboto, sans-serif; overflow-wrap: break-word }
+nav { display: flex; flex-wrap: wrap; gap: .25rem 1.25rem; padding-bottom: .75rem; border-bottom: 1px solid var(--line) }
+nav a { padding: .6rem 0 }
+h1 { font-size: 1.75rem; line-height: 1.25; margin: 2rem 0 1rem; text-wrap: balance }
+h2 { font-size: 1.2rem; line-height: 1.35; margin: 2.25rem 0 .5rem; text-wrap: balance }
+p, ul { margin: 0 0 1rem }
+li { margin-bottom: .4rem }
+a { color: var(--link) }
+</style>
+</head>
+<body>
+<nav>
+<a href="support-vi.html">Trợ giúp</a>
+<a href="privacy-vi.html">Quyền riêng tư</a>
+<a href="support.html" lang="en">English</a>
+</nav>
+<main>
+<h1>Soi 3D: trợ giúp</h1>
+<p><strong>Liên hệ:</strong> viết cho chúng tôi ở <a href="https://github.com/congkhoa/soi-3d-support/issues">https://github.com/congkhoa/soi-3d-support/issues</a>. Cần một tài khoản GitHub miễn phí. Ai cũng đọc được những gì viết ở đó, nên đừng ghi thông tin riêng tư.</p>
+<h2>Mở được file nào?</h2>
+<p>STL (nhị phân và chữ), OBJ, 3MF và GLB. Chưa mở được STEP và G-code. File GLB nén kiểu Draco hoặc meshopt chưa mở được, hãy xuất lại không nén.</p>
+<h2>Kích thước bị sai</h2>
+<p>File STL và OBJ không ghi đơn vị. Soi 3D hiểu là milimét. Bấm vào đơn vị trên thẻ để đổi.</p>
+<h2>App báo vỏ mẫu bị hở hoặc có lỗi</h2>
+<p>File thiếu tam giác, có tam giác bị trùng, hoặc có tam giác quay ngược với các tam giác bên cạnh. Bạn vẫn xem và đo được, nhưng khối lượng và giá chỉ là áng chừng. Bấm "Kiểm tra để in" để thấy lỗi ở đâu.</p>
+<h2>"Kiểm tra để in" xem những gì?</h2>
+<p>Lỗ hở, mặt bị lật vào trong hoặc bị ghi hai lần, thành mỏng, mảnh rời, khoang rỗng, đáy, chỗ nhô ra giữa không trung, và kích thước. Các mức này dành cho máy in sợi nhựa, đầu in 0,4 mm:</p>
+<ul>
+<li>Thành mỏng dưới 0,8 mm: app nhắc cho biết. Vẫn in được, nhưng dễ gãy.</li>
+<li>Thành mỏng dưới 0,4 mm: đầu in còn to hơn thế, nên bản in có thể thiếu chỗ đó. App cảnh báo, và báo "Chưa in được" nếu sẽ mất cả mảng.</li>
+</ul>
+<p>"In được" nghĩa là file lành lặn, không phải lời hứa bản in nào cũng thành công.</p>
+<h2>File 3MF của tôi có nhiều bàn in, nhiều chi tiết</h2>
+<p>App ghi rõ có bao nhiêu. Bấm vào nút ghi số chi tiết để xem riêng một bàn hay một chi tiết. "Kiểm tra để in" xem lần lượt mọi chi tiết nằm trên bàn in, rồi liệt kê chi tiết nào có vấn đề. "In tiếp" chuyển nguyên cả file. Bản sửa là file mới chỉ có chi tiết đang xem; hãy đặt nó thay cho chi tiết cũ trong phần mềm cắt lớp.</p>
+<h2>Bản sửa thay đổi những gì?</h2>
+<p>Lỗi nhỏ thì vá ngay tại chỗ. Nhiều lỗi thì app dựng một lớp vỏ mới quanh mẫu: kín, đặc, thành dày từ khoảng 1,2 mm, đáy phẳng. Chi tiết nhỏ hơn khoảng 0,4 mm có thể mất, và màu không được giữ. File gốc không bao giờ bị sửa. Bản đã sửa là một file mới trong thư mục Soi 3D của app Tệp.</p>
+<h2>Dấu ≈ trước thể tích nghĩa là gì?</h2>
+<p>Bề mặt có lỗ hở, hoặc file có chi tiết chồng lên nhau hay bị lật mặt trong ra ngoài. Khi đó Soi 3D đo thể tích thay vì cộng lại. Số này gần đúng, không chính xác tuyệt đối.</p>
+<h2>Khối lượng trong báo giá tính thế nào?</h2>
+<p>Vỏ dày đều quanh vật, bên trong đổ đầy theo phần trăm bạn nhập, nhân với khối lượng riêng của nhựa. Chưa tính nhựa đỡ và bản in hỏng.</p>
+<h2>Đã mua Pro mà máy mới vẫn khóa</h2>
+<p>Bấm Pro ở màn hình đầu, rồi bấm Khôi phục gói đã mua. Dùng đúng tài khoản Apple đã mua.</p>
+<h2>Tôi muốn hoàn tiền</h2>
+<p>Apple quyết định việc hoàn tiền: <a href="https://reportaproblem.apple.com">https://reportaproblem.apple.com</a></p>
+</main>
+</body>
+</html>
