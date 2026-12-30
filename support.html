@@ -45,7 +45,7 @@ a { color: var(--link) }
 <h2>My 3MF file has several plates or parts</h2>
 <p>The app shows how many there are. Tap the button with the parts to look at one plate or one part. "Check for printing" looks at every part that lies on a plate, one after the other, and lists those with a problem. "Continue to print" hands on the whole file as it is. A repair makes a new file of the one part that is on screen; put it in place of the old part in your slicer.</p>
 <h2>What does the repair change?</h2>
-<p>Small faults are mended where they are. If there are many, the app builds a new surface around the model: closed, solid, with walls of at least about 1.2 mm and a flat base. Details finer than about 0.4 mm can get lost, and colors are not kept. The original file is never changed. The repaired model is a new file in the folder Soi 3D in the Files app.</p>
+<p>Small faults are mended where they are. If there are many, the app builds a new surface around the model: closed and solid. Walls that are too thin to print become about 1.2 mm thick. If they are only weak, the app asks you first, because thicker walls make the model larger and its holes smaller. A little is cut off the bottom only where that helps the model to stand, and never from a part of a project. Details finer than about 0.4 mm can get lost, and colors are not kept. The original file is never changed. The repaired model is a new file in the folder Soi 3D in the Files app.</p>
 <h2>What does ≈ in front of the volume mean?</h2>
 <p>The surface has holes, or the file has parts that overlap or are inside out. Soi 3D then measures the volume instead of adding it up. It is close, but not exact.</p>
 <h2>How does the quote work out the weight?</h2>
